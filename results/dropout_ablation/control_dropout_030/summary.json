@@ -1,0 +1,31 @@
+{
+  "variant": "control_dropout_030",
+  "dropout": 0.3,
+  "best_epoch": 2,
+  "val_loss": 0.5176213591189454,
+  "accuracy": 0.5530262453133369,
+  "macro_f1": 0.48524122655405494,
+  "mcc": -0.029202191000697125,
+  "f1_unacceptable": 0.2984447246742329,
+  "f1_acceptable": 0.672037728433877,
+  "config": {
+    "seed": 360,
+    "split_sha256": "20d55676cac1ed725df969075c558ecdbcb352503e52d98fd7a681f347ca6f25",
+    "embedding_dim": 64,
+    "hidden_dim": 64,
+    "batch_size": 128,
+    "eval_batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "max_epochs": 12,
+    "patience": 3,
+    "min_delta": 0.0001,
+    "gradient_clip": 1.0,
+    "threshold": 0.5,
+    "pos_weight": 0.4383897889052528,
+    "vocab_size": 11519,
+    "max_len": 20,
+    "checkpoint_selection": "minimum validation loss",
+    "torch": "2.11.0+cu128"
+  }
+}
